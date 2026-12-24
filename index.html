@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Eid ElDesouky | Front-End React Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Cairo', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+            arabic: ['Cairo', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    html, body { overflow-x: hidden; scroll-behavior: smooth; }
+    [dir="rtl"] body { font-family: 'Cairo', sans-serif; }
+    [dir="ltr"] body { font-family: 'Inter', sans-serif; }
+    .min-touch { min-height: 44px; min-width: 44px; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300">
+
+  <!-- Header / Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-slate-950/80 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <a href="#top" class="font-bold text-lg tracking-tight text-blue-600 dark:text-blue-400 whitespace-nowrap">
+        &lt;AhmedEid /&gt;
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#experience" class="hover:text-blue-600 dark:hover:text-blue-400 transition" data-i18n="nav_exp">Experience</a>
+        <a href="#projects" class="hover:text-blue-600 dark:hover:text-blue-400 transition" data-i18n="nav_proj">Projects</a>
+        <a href="#skills" class="hover:text-blue-600 dark:hover:text-blue-400 transition" data-i18n="nav_skills">Skills</a>
+        <a href="#contact" class="hover:text-blue-600 dark:hover:text-blue-400 transition" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="langToggle" class="min-touch px-3 rounded-lg text-xs font-semibold border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          عربي
+        </button>
+        <button id="themeToggle" aria-label="Toggle Theme" class="min-touch flex items-center justify-center rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition text-base">
+          ☀️
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-20">
+
+    <!-- Hero Section -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300 border border-blue-200 dark:border-blue-800">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span data-i18n="hero_badge">Banha, Egypt | Open to Relocation & Remote</span>
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+          <span data-i18n="hero_hi">Hi, I'm</span> <span class="text-blue-600 dark:text-blue-400" data-i18n="hero_name">Ahmed Eid ElDesouky</span>
+        </h1>
+        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl" data-i18n="hero_desc">
+          Front-End React Developer with 2 years of experience building scalable dashboards and web applications for Logistics, Freight, POS, and ERP systems. Proficient in React, TypeScript, Next.js, Redux, and GraphQL API integration.
+        </p>
+        <div class="flex flex-col sm:flex-row flex-wrap gap-3">
+          <a href="https://drive.google.com/file/d/19FmHRzUuNjMyZmBV8z6hnEZ_Z6HiuqS1/view?usp=drivesdk" target="_blank" rel="noopener"
+             class="min-touch inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold bg-blue-600 hover:bg-blue-700 text-white shadow-sm transition text-sm" data-i18n="hero_cv">
+            Download / View CV
+          </a>
+          <a href="#contact"
+             class="min-touch inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition text-sm" data-i18n="hero_contact">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+
+      <!-- Code Card -->
+      <div class="lg:col-span-5 min-w-0 max-w-full">
+        <div class="rounded-2xl bg-slate-900 text-slate-100 border border-slate-800 shadow-xl overflow-hidden font-mono text-xs sm:text-sm" dir="ltr">
+          <div class="flex items-center gap-2 px-4 py-3 bg-slate-800/80 border-b border-slate-700">
+            <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+            <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+            <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+            <span class="ml-2 text-slate-400 text-xs">developer.ts</span>
+          </div>
+          <pre class="p-4 sm:p-5 overflow-x-auto leading-relaxed"><code><span class="text-purple-400">const</span> <span class="text-blue-300">developer</span> = {
+  name: <span class="text-emerald-300">"Ahmed Eid ElDesouky"</span>,
+  role: <span class="text-emerald-300">"Front-End React Developer"</span>,
+  experience: <span class="text-amber-300">"2 Years"</span>,
+  location: <span class="text-emerald-300">"Banha, Egypt"</span>,
+  stack: [
+    <span class="text-emerald-300">"React"</span>, <span class="text-emerald-300">"TypeScript"</span>,
+    <span class="text-emerald-300">"Next.js"</span>, <span class="text-emerald-300">"Redux"</span>,
+    <span class="text-emerald-300">"GraphQL"</span>, <span class="text-emerald-300">"Tailwind"</span>
+  ],
+  openToRelocation: <span class="text-purple-400">true</span>
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="space-y-8">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight" data-i18n="exp_title">Experience</h2>
+      <div class="space-y-6">
+        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+            <h3 class="text-lg font-bold" data-i18n="exp1_role">Front-End Developer (React) — Accurate Smart Solutions</h3>
+            <span class="text-xs font-medium text-blue-600 dark:text-blue-400" data-i18n="exp1_date">Dec 2024 – Present | Banha, Egypt</span>
+          </div>
+          <ul class="list-disc list-inside space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <li data-i18n="exp1_b1">Built and maintained dashboards for Logistics, Freight, POS, and ERP systems, alongside the company's main website and an E-commerce web application, using React, TypeScript, and Redux.</li>
+            <li data-i18n="exp1_b2">Integrated GraphQL APIs (Apollo Client) for real-time data fetching, mutations, and error handling.</li>
+            <li data-i18n="exp1_b3">Designed reusable UI components and shared form/table modules to keep screens consistent across desktop and tablet devices.</li>
+          </ul>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+            <h3 class="text-lg font-bold" data-i18n="exp2_role">Front-End Developer (React) — Dr-Code Software Solutions</h3>
+            <span class="text-xs font-medium text-blue-600 dark:text-blue-400" data-i18n="exp2_date">Apr 2024 – Oct 2024 | Giza, Egypt</span>
+          </div>
+          <ul class="list-disc list-inside space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <li data-i18n="exp2_b1">Developed UI screens using React for NGO, Mwasla, and KSB Garage dashboards.</li>
+            <li data-i18n="exp2_b2">Built responsive layouts across desktop and mobile screens and handled cross-browser compatibility issues.</li>
+            <li data-i18n="exp2_b3">Debugged UI and API integration issues reported during testing and shipped fixes on schedule.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight" data-i18n="proj_title">Projects</h2>
+        <div class="flex flex-wrap gap-2">
+          <button data-filter="all" class="filter-btn min-touch px-4 py-2 rounded-lg text-xs font-semibold bg-blue-600 text-white" data-i18n="filter_all">All</button>
+          <button data-filter="dashboard" class="filter-btn min-touch px-4 py-2 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800" data-i18n="filter_dash">Dashboards</button>
+          <button data-filter="web" class="filter-btn min-touch px-4 py-2 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-800" data-i18n="filter_web">Web Apps</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article data-category="dashboard" class="project-card p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <h3 class="font-bold text-base" data-i18n="p1_title">Logistics, POS & ERP Dashboards</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300" data-i18n="p1_desc">Scalable business management dashboards with GraphQL real-time updates and reusable form/table modules.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-mono text-blue-600 dark:text-blue-400">
+            <span>React</span><span>TypeScript</span><span>Redux</span><span>GraphQL</span>
+          </div>
+        </article>
+
+        <article data-category="web" class="project-card p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <h3 class="font-bold text-base" data-i18n="p2_title">Company Website & E-Commerce App</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300" data-i18n="p2_desc">Modern corporate landing site and responsive e-commerce storefront with dynamic cart and checkout flows.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-mono text-blue-600 dark:text-blue-400">
+            <span>React</span><span>Next.js</span><span>Tailwind</span>
+          </div>
+        </article>
+
+        <article data-category="dashboard" class="project-card p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between gap-4">
+          <div class="space-y-2">
+            <h3 class="font-bold text-base" data-i18n="p3_title">NGO, Mwasla & KSB Garage Dashboards</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300" data-i18n="p3_desc">Multi-role admin interfaces built for cross-browser compatibility and mobile-first usability.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-mono text-blue-600 dark:text-blue-400">
+            <span>React</span><span>REST APIs</span><span>MUI</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="space-y-6">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight" data-i18n="skills_title">Technical Skills</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <h3 class="font-bold text-sm text-blue-600 dark:text-blue-400 mb-2">Core & UI</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300">React, Next.js, TypeScript, ES6+, HTML5, CSS3, SCSS, Tailwind CSS, MUI, Apollo Client</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <h3 class="font-bold text-sm text-blue-600 dark:text-blue-400 mb-2">State Management</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300">Redux, Context API, React Query, Mobile-First Design</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <h3 class="font-bold text-sm text-blue-600 dark:text-blue-400 mb-2">Architecture & APIs</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300">SOLID, DSA, Git, GitHub, RESTful APIs, GraphQL, i18next, Axios, ESLint, Vite</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+        <h3 class="font-bold text-base mb-1" data-i18n="edu_title">B.Sc. in Information Systems</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300" data-i18n="edu_sub">Banha University — 2021</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+        <h3 class="font-bold text-base mb-1" data-i18n="cert_title">Full Stack Web Development Diploma</h3>
+        <p class="text-sm text-slate-600 dark:text-slate-300" data-i18n="cert_sub">Route Academy (IT Training Center) — 2023</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="p-6 sm:p-10 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+      <div class="space-y-2 text-center">
+        <h2 class="text-2xl sm:text-3xl font-bold" data-i18n="contact_title">Let's Work Together</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-300" data-i18n="contact_sub">Available for Junior/Mid Front-End React roles (Remote / Hybrid / On-site).</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-3">
+        <button id="copyEmail" class="min-touch px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition">
+          ahmedeid.dev@outlook.com
+        </button>
+        <a href="tel:+201064766798" class="min-touch inline-flex items-center px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-sm font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 transition" dir="ltr">
+          +201064766798
+        </a>
+        <a href="https://www.linkedin.com/in/ahmedeid-dev/" target="_blank" rel="noopener" class="min-touch inline-flex items-center px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-sm font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          LinkedIn
+        </a>
+        <a href="https://github.com/ahmedeid-dev" target="_blank" rel="noopener" class="min-touch inline-flex items-center px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-sm font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          GitHub
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-6 text-center text-xs text-slate-500">
+    © 2026 Ahmed Eid ElDesouky. All rights reserved.
+  </footer>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 px-4 py-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-semibold shadow-lg opacity-0 pointer-events-none transition-opacity duration-300">
+    Email copied!
+  </div>
+
+  <script>
+    const translations = {
+      en: {
+        nav_exp: "Experience", nav_proj: "Projects", nav_skills: "Skills", nav_contact: "Contact",
+        hero_badge: "Banha, Egypt | Open to Relocation & Remote",
+        hero_hi: "Hi, I'm", hero_name: "Ahmed Eid ElDesouky",
+        hero_desc: "Front-End React Developer with 2 years of experience building scalable dashboards and web applications for Logistics, Freight, POS, and ERP systems. Proficient in React, TypeScript, Next.js, Redux, and GraphQL API integration.",
+        hero_cv: "Download / View CV", hero_contact: "Get in Touch",
+        exp_title: "Experience",
+        exp1_role: "Front-End Developer (React) — Accurate Smart Solutions",
+        exp1_date: "Dec 2024 – Present | Banha, Egypt",
+        exp1_b1: "Built and maintained dashboards for Logistics, Freight, POS, and ERP systems, alongside the company's main website and an E-commerce web application, using React, TypeScript, and Redux.",
+        exp1_b2: "Integrated GraphQL APIs (Apollo Client) for real-time data fetching, mutations, and error handling.",
+        exp1_b3: "Designed reusable UI components and shared form/table modules to keep screens consistent across desktop and tablet devices.",
+        exp2_role: "Front-End Developer (React) — Dr-Code Software Solutions",
+        exp2_date: "Apr 2024 – Oct 2024 | Giza, Egypt",
+        exp2_b1: "Developed UI screens using React for NGO, Mwasla, and KSB Garage dashboards.",
+        exp2_b2: "Built responsive layouts across desktop and mobile screens and handled cross-browser compatibility issues.",
+        exp2_b3: "Debugged UI and API integration issues reported during testing and shipped fixes on schedule.",
+        proj_title: "Projects", filter_all: "All", filter_dash: "Dashboards", filter_web: "Web Apps",
+        p1_title: "Logistics, POS & ERP Dashboards",
+        p1_desc: "Scalable business management dashboards with GraphQL real-time updates and reusable form/table modules.",
+        p2_title: "Company Website & E-Commerce App",
+        p2_desc: "Modern corporate landing site and responsive e-commerce storefront with dynamic cart and checkout flows.",
+        p3_title: "NGO, Mwasla & KSB Garage Dashboards",
+        p3_desc: "Multi-role admin interfaces built for cross-browser compatibility and mobile-first usability.",
+        skills_title: "Technical Skills",
+        edu_title: "B.Sc. in Information Systems", edu_sub: "Banha University — 2021",
+        cert_title: "Full Stack Web Development Diploma", cert_sub: "Route Academy (IT Training Center) — 2023",
+        contact_title: "Let's Work Together",
+        contact_sub: "Available for Junior/Mid Front-End React roles (Remote / Hybrid / On-site).",
+        toast_copied: "Email copied!"
+      },
+      ar: {
+        nav_exp: "الخبرات", nav_proj: "المشاريع", nav_skills: "المهارات", nav_contact: "تواصل معي",
+        hero_badge: "بنها، مصر | متاح للانتقال والعمل عن بُعد",
+        hero_hi: "أهلاً، أنا", hero_name: "أحمد عيد الدسوقي",
+        hero_desc: "مطور واجهات أمامية (Front-End React Developer) بخبرة سنتين في بناء لوحات التحكم وتطبيقات الويب القابلة للتوسع لأنظمة اللوجستيات والشحن ونقاط البيع والـ ERP باستخدام React وTypeScript وNext.js وRedux وGraphQL.",
+        hero_cv: "عرض / تحميل السيرة الذاتية", hero_contact: "تواصل معي",
+        exp_title: "الخبرات العملية",
+        exp1_role: "مطور واجهات أمامية (React) — Accurate Smart Solutions",
+        exp1_date: "ديسمبر 2024 – الحالي | بنها، مصر",
+        exp1_b1: "بناء وصيانة لوحات تحكم أنظمة اللوجستيات والشحن ونقاط البيع (POS) والـ ERP، إلى جانب الموقع الرئيسي للشركة وتطبيق E-commerce باستخدام React وTypeScript وRedux.",
+        exp1_b2: "ربط واجهات GraphQL (Apollo Client) لجلب البيانات الفوري والـ mutations ومعالجة الأخطاء.",
+        exp1_b3: "تصميم مكونات UI قابلة لإعادة الاستخدام ووحدات نماذج وجداول مشتركة للحفاظ على تناسق الشاشات عبر الأجهزة.",
+        exp2_role: "مطور واجهات أمامية (React) — Dr-Code Software Solutions",
+        exp2_date: "أبريل 2024 – أكتوبر 2024 | الجيزة، مصر",
+        exp2_b1: "تطوير واجهات المستخدم باستخدام React للوحات تحكم NGO وMwasla وKSB Garage.",
+        exp2_b2: "بناء تصميمات متجاوبة لجميع الشاشات ومعالجة مشاكل التوافق بين المتصفحات.",
+        exp2_b3: "تصحيح أخطاء الواجهة وتكامل الـ APIs أثناء الاختبارات وتسليم الإصلاحات في مواعيدها.",
+        proj_title: "المشاريع", filter_all: "الكل", filter_dash: "لوحات تحكم", filter_web: "تطبيقات ويب",
+        p1_title: "لوحات تحكم اللوجستيات وPOS وERP",
+        p1_desc: "لوحات تحكم متكاملة لإدارة الأعمال مع تحديثات GraphQL الفورية ومكونات قابلة لإعادة الاستخدام.",
+        p2_title: "موقع الشركة وتطبيق التجارة الإلكترونية",
+        p2_desc: "موقع تعريفي عصري ومتجر إلكتروني متجاوب مع سلة تسوق وتدفق دفع سلس.",
+        p3_title: "لوحات تحكم NGO وMwasla وKSB Garage",
+        p3_desc: "واجهات إدارة متعددة الصلاحيات متوافقة مع مختلف المتصفحات والأجهزة المحمولة.",
+        skills_title: "المهارات التقنية",
+        edu_title: "بكالوريوس نظم المعلومات", edu_sub: "جامعة بنها — 2021",
+        cert_title: "دبلومة تطوير الويب الشامل (Full Stack)", cert_sub: "Route Academy — 2023",
+        contact_title: "لنعمل معاً",
+        contact_sub: "متاح لفرص عمل Front-End React (عن بُعد / هجين / من المقر).",
+        toast_copied: "تم نسخ البريد الإلكتروني!"
+      }
+    };
+
+    const htmlEl = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const langToggle = document.getElementById('langToggle');
+    const toast = document.getElementById('toast');
+
+    let currentLang = localStorage.getItem('lang') || 'en';
+    let currentTheme = localStorage.getItem('theme') || 'dark';
+
+    function applyTheme(theme) {
+      htmlEl.classList.toggle('dark', theme === 'dark');
+      themeToggle.textContent = theme === 'dark' ? '☀️' : '🌙';
+      localStorage.setItem('theme', theme);
+    }
+
+    function applyLang(lang) {
+      htmlEl.setAttribute('lang', lang);
+      htmlEl.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+      langToggle.textContent = lang === 'ar' ? 'EN' : 'عربي';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) el.textContent = translations[lang][key];
+      });
+      localStorage.setItem('lang', lang);
+    }
+
+    themeToggle.addEventListener('click', () => {
+      currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      applyTheme(currentTheme);
+    });
+
+    langToggle.addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      applyLang(currentLang);
+    });
+
+    // Filters
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-blue-600', 'text-white');
+          b.classList.add('bg-slate-200', 'dark:bg-slate-800');
+        });
+        btn.classList.add('bg-blue-600', 'text-white');
+        btn.classList.remove('bg-slate-200', 'dark:bg-slate-800');
+        document.querySelectorAll('.project-card').forEach(card => {
+          card.style.display = (filter === 'all' || card.dataset.category === filter) ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // Copy email
+    document.getElementById('copyEmail').addEventListener('click', () => {
+      navigator.clipboard.writeText('ahmedeid.dev@outlook.com');
+      toast.textContent = translations[currentLang].toast_copied;
+      toast.classList.remove('opacity-0');
+      setTimeout(() => toast.classList.add('opacity-0'), 2000);
+    });
+
+    applyTheme(currentTheme);
+    applyLang(currentLang);
+  </script>
+</body>
+</html>
